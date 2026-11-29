@@ -24,7 +24,8 @@
 <a href="https://github.com/Ponytowns-rewards">@Ponytowns-rewards</a> <br>
 <a href="https://github.com/pt-everypony">@pt-everypony</a> <br>
 <a href="https://github.com/Ponyhonors">@Ponyhonors</a> <br>
-<a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>
+<a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a><br>
+<a href="https://github.com/juminotown">@juminotown</a>
 
 </details>
 
