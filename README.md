@@ -2,14 +2,14 @@
 
   <br>
 
-<img src="https://komarev.com/ghpvc/?username=reflectivesea&color=9d657f&style=flat-square&label=lovers">
+<img src="https://komarev.com/ghpvc/?username=reflectivesea&color=9d657f&style=flat-square&label=gems">
 </div>
 
 
 
  <p align="center">
 
-<img src="https://64.media.tumblr.com/bb0ce589349a53fd0f2d2e612a6c6e1e/985a6e9fc75c9607-0e/s2048x3072/6bdb796419c8072fbc7a7dd3f54a5bf3b6efe620.pnj" width="350">
+<img src="https://i.postimg.cc/904h7xY8/79cd406fdb5d63460d0c1d99e6acf31d.png" width="350">
 </p>
  <p align="center"> <a href="https://mortenax.atabook.org">⍺𝗍⍺𝖻ⲟⲟ𝗄</a>
 </p>
