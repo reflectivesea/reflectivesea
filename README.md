@@ -11,7 +11,7 @@
 
 <img src="https://i.postimg.cc/904h7xY8/79cd406fdb5d63460d0c1d99e6acf31d.png" width="350">
 </p>
- <p align="center"> <a href="https://mortenax.atabook.org">⍺𝗍⍺𝖻ⲟⲟ𝗄</a>
+ <p align="center"> <a href="https://mortenax.atabook.org">⍺𝗍⍺𝖻ⲟⲟ𝗄</a> <a href="https://rentry.co/omiyage/">rentry</a>
 </p>
 
 <div align="center">
