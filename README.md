@@ -1,5 +1,5 @@
 
- <p align="center"> <a href="https://mortenax.atabook.org">⍺𝗍⍺𝖻ⲟⲟ𝗄</a> <a href="https://rentry.co/omiyage/">rentry</a>
+ <p align="center"> <a href="https://mortenax.atabook.org">comments</a> <a href="https://rentry.co/omiyage/">rentry</a>
 </p>
 
 <div align="center">
