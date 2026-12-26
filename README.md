@@ -5,7 +5,7 @@
 <div align="center">
 
 <details>
-<summary>to whoever keeps nominating me tysm</summary>
+<summary>thank you !</summary>
 
 ### pt's padparadscha *land of the lustrous*
 
